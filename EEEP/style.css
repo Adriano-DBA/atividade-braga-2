@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: white;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgb(20, 153, 38);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 1000;
+    padding: 14px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-logo img {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.brand-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #f9fafb;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #cbd5e1;
+    padding: 10px 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.nav-list a:hover {
+    background: rgba(59, 130, 246, 0.25);
+    color: #ffffff;
+}
+
+.hero {
+    padding: 140px 0 80px;
+    text-align: center;
+    background: rgb(255, 140, 0)
+}
+
+.hero-content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.hero-content p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.1rem;
+    color: #cbd5e1;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.section.alt {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    color: rgb(22, 141, 76);
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    color: rgb(72, 155, 72);
+    font-size: 1rem;
+}
+
+.about-card {
+    background: rgb(68, 170, 94);
+    padding: 35px;
+    border-radius: 18px;
+    max-width: 750px;
+    margin: auto;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0px 12px 35px rgba(0, 0, 0, 0.35);
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(59, 130, 246, 0.55);
+}
+
+.about-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.about-card p {
+    color: #cbd5e1;
+    margin-bottom: 12px;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.course-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(34, 211, 238, 0.55);
+}
+
+.course-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #f18d1b;
+}
+
+.course-card p {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+}
+
+.carousel-wrapper {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0px 12px 35px rgba(0, 0, 0, 0.35);
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.carousel-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carousel-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(59, 130, 246, 0.35);
+    border-radius: 10px;
+}
+
+.carousel-wrapper::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.carousel-track {
+    display: flex;
+    gap: 0;
+}
+
+.carousel-track img {
+    width: 100%;
+    min-width: 100%;
+    height: 400px;
+    object-fit: cover;
+    scroll-snap-align: start;
+    transition: 0.3s;
+}
+
+.carousel-wrapper.small {
+    max-width: 700px;
+}
+
+.carousel-wrapper.small img {
+    height: 320px;
+}
+
+.contato-card {
+    text-align: center;
+}
+
+.insta-link {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.insta-link:hover {
+    color: #ffffff ;
+    text-decoration: underline;
+}
+
+.footer {
+    padding: 30px 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(15, 23, 42, 0.92);
+}
+
+.footer-content p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 1000px) {
+    .courses-grid {
+    grid-template-columns: repeat(2, 1fr);
+    }
+
+    .carousel-track img {
+    height: 320px;
+    }
+}
+
